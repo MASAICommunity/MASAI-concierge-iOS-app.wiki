@@ -1,4 +1,5 @@
 **Welcome to the MASAI-concierge-iOS-app wiki!**
+![](https://github.com/MASAICommunity/MASAI-concierge-iOS-app/blob/master/iOS/Masai%20mobility.png)
 
 The MASAI Concierge App allows the user to manage all relevant trip information in just one app. All bookings are listed in the app. The user can directly view the details of the respective trip sections. 
 
